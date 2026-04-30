@@ -1,0 +1,11 @@
+{
+  "rewrites": [
+    { "source": "/healthcheck", "destination": "/api/proxy?path=healthcheck" },
+    { "source": "/auth/:path*", "destination": "/api/proxy?path=auth/:path*" },
+    { "source": "/rest/:path*", "destination": "/api/proxy?path=rest/:path*" },
+    { "source": "/realtime/:path*", "destination": "/api/proxy?path=realtime/:path*" },
+    { "source": "/storage/:path*", "destination": "/api/proxy?path=storage/:path*" },
+    { "source": "/functions/:path*", "destination": "/api/proxy?path=functions/:path*" },
+    { "source": "/", "destination": "/api/proxy?path=healthcheck" }
+  ]
+}
